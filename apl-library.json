@@ -3,7 +3,7 @@
  "package": "correctionlib",
  "version": "1.0.0",
  "title": "مكتبة correctionlib للغة APL",
- "description": "مكتبة correctionlib للغة APL. كلمات عربية للغة APL تلف حزمة correctionlib.",
+ "description": "تطبيق تصحيحات مُعرّفة في JSON بأسماء عربية: قراءتها وترميزها وكتابتها.",
  "entry": "correctionlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
